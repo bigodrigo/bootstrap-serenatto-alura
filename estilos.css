@@ -53,3 +53,26 @@ input[type=checkbox]:checked {
 .banner-3 {
   background-image: url(./assets/banner-3.png);
 }
+
+.input-range::-webkit-slider-thumb {
+  background-color: var(--marrom-claro);
+}
+
+.marrom-claro {
+  background-color: var(--marrom-claro);
+}
+
+[data-bs-theme="dark"] {
+  color: white;
+
+  .text-black {
+    color: white !important;
+  }
+
+  .nav-link, .card-body, .offcanvas, .accordion, .btn {
+    --bs-nav-link-color: white;
+    --bs-card-color: white;
+    --bs-offcanvas-color: white;
+    --bs-body-color: white;
+  }
+}
